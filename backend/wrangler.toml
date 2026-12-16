@@ -1,0 +1,16 @@
+# 必須與 Cloudflare 上這個 Worker 的名稱完全相同，否則 Workers Builds 會部署失敗
+name = "focusflow-ai-backend"
+main = "src/index.ts"
+compatibility_date = "2025-09-01"
+[vars]
+LINE_MODE = "live"
+AI_DAILY_LIMIT = "200"
+[[d1_databases]]
+binding = "DB"
+database_name = "focusflow"
+# 貼上 D1 的 Database ID（UUID）。不是資料庫名稱。
+database_id = "97ace98e-bbf8-4916-8374-bd5564821dfb"
+
+# 讓 npm run dev 同時提供前端網頁與 API（同一個網址，不需處理跨網域）
+[assets]
+directory = "../frontend"

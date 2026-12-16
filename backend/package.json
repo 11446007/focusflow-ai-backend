@@ -1,0 +1,4 @@
+{"name":"focusflow-backend","private":true,"type":"module","scripts":{
+"test":"node --experimental-strip-types test/run.mjs",
+"db:local":"wrangler d1 execute focusflow --local --file=../database/schema.sql && wrangler d1 execute focusflow --local --file=../database/seed.words.sql",
+"dev":"wrangler dev","check":"node scripts/check.mjs","deploy":"node scripts/check.mjs && wrangler deploy"},"devDependencies":{"wrangler":"^4"}}
